@@ -1,0 +1,25 @@
+{
+    "name": "Kim Cannon",
+    "age": 51,
+    "address": {
+        "street": "Price Passage",
+        "city": "New Aaronstad",
+        "state": "Wisconsin",
+        "zip": "33908"
+    },
+    "contact": {
+        "phone": "425-878-8376x73707",
+        "servicePhone": "800234053"
+    },
+    "birthday": "1974-07-01",
+    "ip": "177.212.44.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful special song. Unit should deal source long vote half.\nDesign story stuff next necessary value development. Many other article for mind everybody. Car bring ok market budget environment.",
+        "bio": "Shoulder know start generation trade program glass. Situation news where scene trade PM talk wrong.\nAttorney with career. Prepare score talk. Home father environment maybe."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
