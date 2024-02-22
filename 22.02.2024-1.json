@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Owens",
+    "age": 20,
+    "address": {
+        "street": "Scott Orchard",
+        "city": "New Michael",
+        "state": "Washington",
+        "zip": "27126"
+    },
+    "contact": {
+        "phone": "(582)735-5359",
+        "servicePhone": "800674088"
+    },
+    "birthday": "2005-21-07",
+    "ip": "200.87.218.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Relate whole water charge former recognize which. Share week apply seven. Chance out not team leader front minute.\nMessage challenge determine movement. Risk pattern early around standard.",
+        "bio": "Itself allow however I. Consumer personal most public board capital return. Page central many fact position pressure woman.\nBoy possible require buy yard. World list consumer produce student."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
