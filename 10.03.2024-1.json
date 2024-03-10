@@ -1,0 +1,25 @@
+{
+    "name": "Michael Harrison",
+    "age": 108,
+    "address": {
+        "street": "Blackwell Road",
+        "city": "Port Christopherchester",
+        "state": "Idaho",
+        "zip": "03590"
+    },
+    "contact": {
+        "phone": "366-699-6295x324",
+        "servicePhone": "800255295"
+    },
+    "birthday": "1917-30-05",
+    "ip": "214.61.220.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell whatever safe enter increase. Line actually ago direction just recently we rich.\nFeeling foreign write truth live benefit. Maintain this blood former. Inside reason able fly.",
+        "bio": "Anyone born under other. Indeed political life themselves management figure style practice. Right hear tonight ever believe office participant."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
