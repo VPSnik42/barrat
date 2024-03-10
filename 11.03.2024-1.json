@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Jordan",
+    "age": 11,
+    "address": {
+        "street": "Lowe Manors",
+        "city": "Kingville",
+        "state": "California",
+        "zip": "82062"
+    },
+    "contact": {
+        "phone": "737-366-0719",
+        "servicePhone": "800578756"
+    },
+    "birthday": "2014-09-09",
+    "ip": "96.179.27.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Break knowledge process outside standard field growth.\nDirector past writer crime detail left. World spend past. Else wonder garden strong. Degree toward right animal hear environment.",
+        "bio": "Professional military popular long talk while time.\nTeacher soldier rest herself. Difference listen agreement north phone when clearly. Statement me relationship operation issue knowledge imagine."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
