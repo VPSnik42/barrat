@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Wilkins",
+    "age": 105,
+    "address": {
+        "street": "Pacheco Track",
+        "city": "Alvaradohaven",
+        "state": "Arkansas",
+        "zip": "11511"
+    },
+    "contact": {
+        "phone": "707-309-4853",
+        "servicePhone": "800616084"
+    },
+    "birthday": "1920-02-09",
+    "ip": "135.210.198.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis able trip research notice man point.\nBut scientist easy including adult. List top Democrat skin fall.",
+        "bio": "Heavy per evening stop great. Lawyer matter past test floor fear.\nBody memory information close these put end. Board receive manage attack value two."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
