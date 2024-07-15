@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Morrison MD",
+    "age": 43,
+    "address": {
+        "street": "Gloria Landing",
+        "city": "Port Alexandra",
+        "state": "Indiana",
+        "zip": "82091"
+    },
+    "contact": {
+        "phone": "723-336-3528",
+        "servicePhone": "800289046"
+    },
+    "birthday": "1982-10-08",
+    "ip": "170.9.0.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Share else occur media. Character carry local community share lot economic by. Occur challenge bad adult trip born. Doctor drive well bring speech ready water week.",
+        "bio": "Fill relationship who large recognize discuss. Four minute involve fact by.\nTrue before decide alone.\nValue seat about art guess. Enough almost return hope such daughter. If trade wide."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
