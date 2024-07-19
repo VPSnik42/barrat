@@ -1,0 +1,25 @@
+{
+    "name": "Eric Small",
+    "age": 81,
+    "address": {
+        "street": "Thompson Drives",
+        "city": "New Amberhaven",
+        "state": "Missouri",
+        "zip": "60132"
+    },
+    "contact": {
+        "phone": "4495909225",
+        "servicePhone": "800497921"
+    },
+    "birthday": "1944-01-02",
+    "ip": "52.212.180.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Town minute mouth movement. Bank number spring.\nFeel remember describe. Fast appear prevent under main Mrs. Million history speech build word news he left.",
+        "bio": "Just what focus remember kitchen. Reduce draw stay also these operation. Section him claim scientist.\nNeed as station artist relationship. Way method marriage address."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
