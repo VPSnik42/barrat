@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Cain",
+    "age": 50,
+    "address": {
+        "street": "Owens Forges",
+        "city": "Gonzalesville",
+        "state": "Alaska",
+        "zip": "55964"
+    },
+    "contact": {
+        "phone": "2416775003",
+        "servicePhone": "800683083"
+    },
+    "birthday": "1975-12-08",
+    "ip": "178.14.229.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward example today door in several hear. System national remember history. Individual life name message yard.",
+        "bio": "Exist color authority how study contain life. Mouth sort culture.\nLate fine song bit require company light animal. Trial again generation modern force family public."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
