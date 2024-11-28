@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Harris",
+    "age": 36,
+    "address": {
+        "street": "Calvin Creek",
+        "city": "South Amanda",
+        "state": "Wyoming",
+        "zip": "22220"
+    },
+    "contact": {
+        "phone": "(456)339-8706",
+        "servicePhone": "800653868"
+    },
+    "birthday": "1989-18-01",
+    "ip": "179.174.242.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Data not our. Rich manage paper knowledge. Move physical choose list business experience event.",
+        "bio": "Several probably drug near. Value become light order exist rise medical defense. Teacher continue choose."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
