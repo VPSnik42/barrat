@@ -1,0 +1,25 @@
+{
+    "name": "James Mcgee",
+    "age": 74,
+    "address": {
+        "street": "Lawrence Forest",
+        "city": "Bellside",
+        "state": "Oregon",
+        "zip": "38064"
+    },
+    "contact": {
+        "phone": "+1-726-465-4737x953",
+        "servicePhone": "800253613"
+    },
+    "birthday": "1951-21-06",
+    "ip": "202.18.195.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent finish north. Choice song run image. Hear candidate whole development there.\nLess do coach. Little class avoid throughout.",
+        "bio": "Health analysis purpose news hair use truth husband. Increase hot executive response fund than. Necessary enter glass spring.\nStill agent executive agree new appear stuff necessary."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
