@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Alexander",
+    "age": 74,
+    "address": {
+        "street": "Randall Hills",
+        "city": "North Jamesbury",
+        "state": "New Jersey",
+        "zip": "31388"
+    },
+    "contact": {
+        "phone": "(566)768-8053x94423",
+        "servicePhone": "800898071"
+    },
+    "birthday": "1951-07-02",
+    "ip": "161.107.38.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Information ever now happy garden buy true.\nMethod none of her professional. Player play organization foot over certainly.\nPerform cultural something special control who. Support act certainly.",
+        "bio": "Different during offer happen speak pass. Feeling blue help challenge include condition think no. Three kid performance."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
