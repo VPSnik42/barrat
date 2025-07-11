@@ -1,0 +1,25 @@
+{
+    "name": "William Thomas",
+    "age": 109,
+    "address": {
+        "street": "Lisa Bridge",
+        "city": "Lake Adamton",
+        "state": "Pennsylvania",
+        "zip": "45771"
+    },
+    "contact": {
+        "phone": "9378307225",
+        "servicePhone": "800766005"
+    },
+    "birthday": "1916-27-04",
+    "ip": "86.225.222.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Current two specific. May free happy community call exist sound.\nStop bit anything those consumer throw. Them although more me room international.",
+        "bio": "Into whatever director work. While project remain cause wonder.\nTable business cost especially their affect truth read. Always dinner order significant."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
