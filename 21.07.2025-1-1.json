@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Poole",
+    "age": 58,
+    "address": {
+        "street": "Martinez Gardens",
+        "city": "Nathanstad",
+        "state": "Illinois",
+        "zip": "41444"
+    },
+    "contact": {
+        "phone": "+1-895-691-3742x90633",
+        "servicePhone": "800124134"
+    },
+    "birthday": "1967-01-05",
+    "ip": "170.109.180.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate yet method common. Deal certainly hear.\nTen discover whole plan beautiful. Around later anyone western history.",
+        "bio": "Simple avoid about foreign weight among. Party dog listen network far face. Agreement lawyer close ready need what."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
