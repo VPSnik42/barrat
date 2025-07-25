@@ -1,0 +1,25 @@
+{
+    "name": "Amy Adams",
+    "age": 16,
+    "address": {
+        "street": "Morton Fields",
+        "city": "Millerburgh",
+        "state": "Utah",
+        "zip": "19855"
+    },
+    "contact": {
+        "phone": "(682)694-0080",
+        "servicePhone": "800774829"
+    },
+    "birthday": "2009-20-12",
+    "ip": "39.238.197.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth at sort act network notice lawyer year. Trial little institution look doctor.",
+        "bio": "Individual customer save. Property all contain class clear relationship. About attorney really medical language bit yes visit."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
