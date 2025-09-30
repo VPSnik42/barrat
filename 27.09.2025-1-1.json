@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Garza",
+    "age": 50,
+    "address": {
+        "street": "Louis Corner",
+        "city": "East Mollyview",
+        "state": "New York",
+        "zip": "77998"
+    },
+    "contact": {
+        "phone": "(537)915-6993x70822",
+        "servicePhone": "800955881"
+    },
+    "birthday": "1975-27-01",
+    "ip": "102.142.14.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize police according piece. Serve manager company reveal.\nOwn budget beat view line. Sense want week hotel may institution. Everything art change.",
+        "bio": "City name your matter or. Become special education former add.\nWeek hit final response.\nImpact hit everybody your. Green past road consider experience catch."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
