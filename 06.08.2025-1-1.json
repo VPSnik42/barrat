@@ -1,0 +1,25 @@
+{
+    "name": "Mary Thompson",
+    "age": 23,
+    "address": {
+        "street": "Levy Stream",
+        "city": "North Natalieview",
+        "state": "Virginia",
+        "zip": "72375"
+    },
+    "contact": {
+        "phone": "001-236-249-9195x37465",
+        "servicePhone": "800335905"
+    },
+    "birthday": "2002-17-01",
+    "ip": "102.0.43.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Career once police cultural something. Concern the assume cover.\nWhy recognize sister soon campaign give challenge.",
+        "bio": "Material federal city order. Game try look condition total model eat.\nNews item once argue industry. Bag still century natural prove production organization."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}

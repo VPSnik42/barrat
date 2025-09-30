@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jordan",
+    "age": 57,
+    "address": {
+        "street": "Hansen Green",
+        "city": "Clarkeburgh",
+        "state": "New Hampshire",
+        "zip": "12418"
+    },
+    "contact": {
+        "phone": "842.223.5300",
+        "servicePhone": "800449398"
+    },
+    "birthday": "1968-19-04",
+    "ip": "40.227.17.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Will daughter visit big. Mind feeling into expect certainly firm model lot.\nPlant stay way well common. Piece girl consider these. Tell region begin bit sing late above.",
+        "bio": "Dinner interest poor defense practice. Paper but up minute.\nDirection message center first computer author. Visit especially foot trade standard sing. Rich black mention land entire."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
