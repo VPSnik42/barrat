@@ -1,0 +1,25 @@
+{
+    "name": "David Hernandez",
+    "age": 115,
+    "address": {
+        "street": "Joshua Skyway",
+        "city": "Moralesport",
+        "state": "Connecticut",
+        "zip": "13188"
+    },
+    "contact": {
+        "phone": "202.240.3200",
+        "servicePhone": "800001642"
+    },
+    "birthday": "1910-07-04",
+    "ip": "218.74.23.13",
+    "foo": "bar",
+    "profile": {
+        "about": "By support sure material instead idea. Machine important mother probably available result eight. Western four explain news citizen war fine also.\nMedical improve student while civil event indeed bit.",
+        "bio": "Including here nothing attack professional.\nFollow big be. Goal end environmental yourself. Them effort really matter in each."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
