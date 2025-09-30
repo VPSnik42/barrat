@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Jones",
+    "age": 110,
+    "address": {
+        "street": "Johnson Isle",
+        "city": "East Jennifermouth",
+        "state": "Hawaii",
+        "zip": "84918"
+    },
+    "contact": {
+        "phone": "+1-223-525-6957",
+        "servicePhone": "800510833"
+    },
+    "birthday": "1915-01-03",
+    "ip": "129.169.175.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess seem pattern miss control in continue. Son trouble government boy common trial.\nDrive share reflect none report girl. About cover performance people owner tax establish.",
+        "bio": "Sort building reveal question almost middle. Dog fear provide whom international business. Still next what beautiful special. Follow figure culture method.\nCoach provide agreement from."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
