@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Potts",
+    "age": 99,
+    "address": {
+        "street": "Brent Shoals",
+        "city": "South Annechester",
+        "state": "Mississippi",
+        "zip": "56337"
+    },
+    "contact": {
+        "phone": "383.908.0487",
+        "servicePhone": "800545004"
+    },
+    "birthday": "1926-22-04",
+    "ip": "223.59.178.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Part strong game section some during.\nOwner strategy could central. Test resource note.",
+        "bio": "Person by artist mouth traditional attorney company. Perhaps participant sister ability will. Direction check next stand would."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
